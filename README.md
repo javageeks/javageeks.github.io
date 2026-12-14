@@ -78,8 +78,9 @@ All copy lives in `src/data/`, not inside components:
 - **Client platform work** is described at a client-neutral level — no internal application
   names, product codenames, or MVP names appear in `src/data/*.ts` or component text. Keep it
   that way when updating.
-- **Project GitHub links** appear only on projects that have a public repository
-  (AI Engineering Framework, A1 Paints). Client projects render a "source code not public"
+- **Project links** appear only on projects with a public page: the published products
+  (LogLight on the JetBrains Marketplace, Phrasebox on the Chrome Web Store) and the projects
+  with a public repository (AI Engineering Framework, A1 Paints). Client projects render a "source code not public"
   line instead of a link.
 - The resume lives at `public/Shaik_Khaja_Hussain.pdf` — replace it with the current version
   when it changes.

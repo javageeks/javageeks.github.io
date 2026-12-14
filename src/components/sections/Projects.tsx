@@ -11,8 +11,8 @@ export function Projects() {
     <Section
       id="projects"
       eyebrow="Featured Projects"
-      title="Selected work, from frameworks to full platforms"
-      description="A mix of open-source tooling and complete business platforms."
+      title="Selected work, from shipped tools to full platforms"
+      description="Published developer tools, engineering frameworks, and complete business platforms."
       tone="raised"
     >
       <motion.div
@@ -58,7 +58,7 @@ export function Projects() {
             </div>
 
             {project.links.length > 0 ? (
-              <div className="mt-6 flex gap-4 border-t border-base-500 pt-5">
+              <div className="mt-6 flex flex-wrap gap-x-4 gap-y-2 border-t border-base-500 pt-5">
                 {project.links.map((link) => (
                   <a
                     key={link.href}

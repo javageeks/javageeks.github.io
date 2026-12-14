@@ -1,11 +1,52 @@
 import type { FeaturedProject } from "@/types";
 
 /**
+ * Phrasebox and LogLight are published products and link to their public pages.
  * Only AI Engineering Framework and A1 Paints have public repositories.
  * Client platform work (telecommunications customer servicing, banking consent processing)
  * is described at a level that does not expose internal application names or codenames.
  */
 export const featuredProjects: FeaturedProject[] = [
+  {
+    id: "loglight",
+    name: "LogLight — Log File Viewer",
+    tagline: "Free log viewer plugin for IntelliJ IDEA and other JetBrains IDEs.",
+    description:
+      "A JetBrains plugin, published on the JetBrains Marketplace, that makes .log files readable the moment they open. It detects 13 common formats (Spring Boot, Logback/Log4j, Python, Rails, nginx, JSON lines) with no regex setup, and helps you move from an error to its cause quickly. Runs fully offline with no account and no telemetry.",
+    architecture: [
+      "Automatic format detection, plus custom formats, with error and warning counts and scrollbar markers.",
+      "Folded stack traces with click-through to the source line, filters by level, text, logger, or thread, and a Patterns view that groups repeating errors.",
+      "Large-file table view that reads only the visible rows, tested on a 286 MB log with 1.8 million entries.",
+      "Copy for AI: copies an error with its stack trace and context while masking emails, IPs, tokens, and keys.",
+    ],
+    technologies: ["IntelliJ Platform", "JetBrains Marketplace", "Developer Tooling"],
+    screenshotLabel: "LogLight — log viewer inside the IDE",
+    links: [
+      { label: "JetBrains Marketplace", href: "https://plugins.jetbrains.com/plugin/36663-loglight--log-file-viewer" },
+      { label: "Docs", href: "https://javageeks.github.io/loglight-support/" },
+      { label: "Demo video", href: "https://youtu.be/ARADPmUerok" },
+    ],
+    featured: true,
+  },
+  {
+    id: "phrasebox",
+    name: "Phrasebox — Text Expander",
+    tagline: "Chrome extension that turns short keywords into saved messages.",
+    description:
+      "A text expander published on the Chrome Web Store. Type a short keyword such as ;sig and it expands into a saved snippet in any text box, including rich editors like Gmail, LinkedIn, and chat apps. Snippets stay in the browser, and keyword matching runs locally, so nothing you type is sent to a server. Free tier plus a one-time Pro upgrade.",
+    architecture: [
+      "Keyword expansion that works in plain text fields and rich editors, plus a search picker (Ctrl+Shift+Space or ;;).",
+      "Local-first storage with daily automatic backups and CSV import and export.",
+      "Dynamic snippets with date and time variables, and in Pro, fill-in fields, drop-downs, formatted text, and folders.",
+    ],
+    technologies: ["Chrome Extension", "Manifest V3", "Cloudflare Workers"],
+    screenshotLabel: "Phrasebox — keyword expansion in the browser",
+    links: [
+      { label: "Chrome Web Store", href: "https://chromewebstore.google.com/detail/koalhbpnadmlhejeaabjfbngeegicocf" },
+      { label: "Website", href: "https://meensat-site.phrasebox.workers.dev/" },
+    ],
+    featured: true,
+  },
   {
     id: "ai-engineering-framework",
     name: "AI Engineering Framework",
